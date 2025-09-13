@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Interaction Example 1</string>
+    <string name="valbtsend">SEND</string>
+    <string name="valbtback">BACK</string>
+</resources>
